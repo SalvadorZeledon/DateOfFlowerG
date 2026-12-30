@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="Ilustración provisional de una mesa de restaurante junto a una ventana">
+  <defs>
+    <clipPath id="mesa-window">
+      <path d="M 412 560 V 300 C 412 190 486 118 600 118 C 714 118 788 190 788 300 V 560 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Wall and floor -->
+  <rect width="1200" height="800" fill="#F1E7D3"/>
+  <rect y="640" width="1200" height="160" fill="#E2D3B8"/>
+  <rect y="630" width="1200" height="22" fill="#D5C4A6"/>
+  <g stroke="#CDBB9C" stroke-width="2" opacity="0.7">
+    <path d="M 0 700 H 1200"/>
+    <path d="M 0 756 H 1200"/>
+    <path d="M 250 652 L 210 800"/>
+    <path d="M 600 652 V 800"/>
+    <path d="M 950 652 L 990 800"/>
+  </g>
+
+  <!-- Soft sun disc on the wall -->
+  <circle cx="210" cy="210" r="86" fill="#EBC54F" opacity="0.16"/>
+  <circle cx="1010" cy="140" r="64" fill="#839B78" opacity="0.14"/>
+
+  <!-- Arched window -->
+  <path d="M 384 580 V 300 C 384 174 470 92 600 92 C 730 92 816 174 816 300 V 580 Z" fill="#35483A"/>
+  <g clip-path="url(#mesa-window)">
+    <rect x="412" y="110" width="376" height="460" fill="#DCE8DD"/>
+    <circle cx="678" cy="238" r="50" fill="#EBC54F"/>
+    <circle cx="678" cy="238" r="68" fill="none" stroke="#EBC54F" stroke-width="3" stroke-dasharray="3 11" stroke-linecap="round" opacity="0.8"/>
+    <path d="M 388 450 C 450 390 520 398 574 444 C 622 404 692 400 744 438 C 778 420 806 424 832 444 V 600 H 388 Z" fill="#A9BCA1"/>
+    <path d="M 388 500 C 452 456 512 468 566 502 C 630 462 706 476 756 504 C 782 492 812 496 832 510 V 600 H 388 Z" fill="#839B78"/>
+    <path d="M 388 548 C 470 520 564 532 640 552 C 704 534 782 540 832 558 V 600 H 388 Z" fill="#5F7C63"/>
+    <!-- Trees outside -->
+    <g>
+      <path d="M 470 452 V 386" stroke="#35483A" stroke-width="7" stroke-linecap="round"/>
+      <circle cx="470" cy="366" r="38" fill="#6F8C6F"/>
+      <circle cx="446" cy="386" r="24" fill="#7E9979"/>
+      <circle cx="494" cy="388" r="22" fill="#5F7C63"/>
+    </g>
+    <!-- Cloud -->
+    <g fill="#FFFDF8" opacity="0.9">
+      <path d="M 548 192 C 552 178 570 174 580 184 C 589 174 608 176 612 190 C 626 188 634 196 634 204 C 614 210 566 210 546 202 Z"/>
+    </g>
+    <!-- Tiny birds -->
+    <g fill="none" stroke="#35483A" stroke-width="3" stroke-linecap="round" opacity="0.5">
+      <path d="M 720 186 C 726 180 732 180 736 185 C 740 180 746 180 752 186"/>
+      <path d="M 762 208 C 766 204 770 204 773 207 C 776 204 780 204 784 208"/>
+    </g>
+  </g>
+  <!-- Window mullions -->
+  <rect x="595" y="110" width="10" height="460" fill="#35483A"/>
+  <rect x="412" y="356" width="376" height="10" fill="#35483A"/>
+  <rect x="412" y="548" width="376" height="14" fill="#35483A"/>
+  <!-- Window sill -->
+  <rect x="368" y="574" width="464" height="18" rx="9" fill="#E8DDC8" stroke="#35483A" stroke-width="4"/>
+
+  <!-- Linen curtains -->
+  <path d="M 330 96 C 372 110 392 152 396 210 C 372 300 372 430 392 566 L 344 566 C 334 440 330 260 330 96 Z" fill="#E9DFCB"/>
+  <path d="M 870 96 C 828 110 808 152 804 210 C 828 300 828 430 808 566 L 856 566 C 866 440 870 260 870 96 Z" fill="#E9DFCB"/>
+  <path d="M 356 130 C 350 280 352 420 360 548 M 844 130 C 850 280 848 420 840 548" fill="none" stroke="#C9B99E" stroke-width="3" stroke-linecap="round" opacity="0.8"/>
+
+  <!-- Framed botanical print on the right wall -->
+  <g transform="translate(948 196) rotate(2)">
+    <rect x="-74" y="-96" width="160" height="204" rx="4" fill="#FAF6ED" stroke="#35483A" stroke-width="6"/>
+    <rect x="-58" y="-80" width="128" height="172" fill="#F2EBDE"/>
+    <path d="M 6 70 C 4 30 -4 -8 10 -50" fill="none" stroke="#6F8864" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 4 38 C -20 24 -34 30 -40 46 C -20 54 -4 50 4 38 Z" fill="#839B78"/>
+    <path d="M 6 10 C 28 -2 42 2 50 18 C 32 28 14 24 6 10 Z" fill="#839B78"/>
+    <path d="M 8 -18 C -12 -30 -26 -26 -32 -12 C -16 -2 0 -6 8 -18 Z" fill="#6F8864"/>
+    <g transform="translate(10 -48)">
+      <g fill="#FFFDF8" stroke="#35483A" stroke-width="2">
+        <ellipse cx="0" cy="-12" rx="6" ry="10"/>
+        <ellipse cx="0" cy="-12" rx="6" ry="10" transform="rotate(60)"/>
+        <ellipse cx="0" cy="-12" rx="6" ry="10" transform="rotate(120)"/>
+        <ellipse cx="0" cy="-12" rx="6" ry="10" transform="rotate(180)"/>
+        <ellipse cx="0" cy="-12" rx="6" ry="10" transform="rotate(240)"/>
+        <ellipse cx="0" cy="-12" rx="6" ry="10" transform="rotate(300)"/>
+      </g>
+      <circle r="8" fill="#EBC54F" stroke="#35483A" stroke-width="2"/>
+    </g>
+  </g>
+
+  <!-- Pendant lamp -->
+  <path d="M 1038 0 V 278" stroke="#35483A" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="1038" cy="342" r="82" fill="#EBC54F" opacity="0.16"/>
+  <path d="M 982 306 C 988 282 1012 270 1038 270 C 1064 270 1088 282 1094 306 L 1102 322 H 974 Z" fill="#EBC54F" stroke="#35483A" stroke-width="5" stroke-linejoin="round"/>
+  <ellipse cx="1038" cy="326" rx="30" ry="10" fill="#FFF3C9"/>
+  <circle cx="1038" cy="340" r="11" fill="#FFFDF8" stroke="#35483A" stroke-width="3"/>
+
+  <!-- Chairs behind table -->
+  <g stroke="#35483A" stroke-width="7" fill="#B7C6AD" stroke-linejoin="round">
+    <path d="M 182 690 V 470 C 182 430 214 410 250 410 C 286 410 318 430 318 470 V 690 Z"/>
+    <path d="M 222 470 V 620 M 278 470 V 620"/>
+    <path d="M 920 690 V 470 C 920 430 952 410 988 410 C 1024 410 1056 430 1056 470 V 690 Z"/>
+    <path d="M 960 470 V 620 M 1016 470 V 620"/>
+  </g>
+
+  <!-- Table -->
+  <path d="M 254 604 L 272 742 C 274 752 284 756 296 756 H 904 C 916 756 926 752 928 742 L 946 604 Z" fill="#EFE5D2" stroke="#35483A" stroke-width="5" stroke-linejoin="round"/>
+  <g opacity="0.55" stroke="#B8C6AE" stroke-width="14">
+    <path d="M 330 610 L 342 754"/>
+    <path d="M 870 610 L 858 754"/>
+  </g>
+  <path d="M 240 600 C 240 580 400 568 600 568 C 800 568 960 580 960 600 C 960 620 800 634 600 634 C 400 634 240 620 240 600 Z" fill="#FFFDF8" stroke="#35483A" stroke-width="5"/>
+  <!-- Cloth folds -->
+  <path d="M 350 644 C 356 680 356 716 352 748 M 468 654 C 472 688 472 718 468 752 M 732 654 C 728 688 728 718 732 752 M 850 644 C 844 680 844 716 848 748" fill="none" stroke="#D8CAB2" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Plates -->
+  <g>
+    <ellipse cx="452" cy="598" rx="102" ry="26" fill="#F2EBDE" stroke="#35483A" stroke-width="4"/>
+    <ellipse cx="452" cy="596" rx="78" ry="17" fill="#FFFDF8" stroke="#C9B99E" stroke-width="3"/>
+    <!-- Pasta nest -->
+    <g fill="none" stroke="#D9A441" stroke-width="7" stroke-linecap="round">
+      <path d="M 406 592 C 424 580 454 580 468 590 C 482 598 494 594 500 588"/>
+      <path d="M 414 598 C 436 590 454 600 474 596 C 486 594 494 598 502 594"/>
+      <path d="M 424 586 C 440 594 462 586 478 590 C 490 592 496 588 500 584"/>
+    </g>
+    <g fill="none" stroke="#EBC54F" stroke-width="5" stroke-linecap="round">
+      <path d="M 420 594 C 438 584 460 590 472 586 C 482 584 488 588 494 590"/>
+    </g>
+    <g fill="#839B78" stroke="#35483A" stroke-width="2.5">
+      <path d="M 438 584 C 430 574 436 566 446 568 C 450 576 446 582 438 584 Z"/>
+      <path d="M 470 594 C 478 586 488 588 490 596 C 482 602 474 600 470 594 Z"/>
+    </g>
+    <g fill="#C96F4C">
+      <circle cx="456" cy="594" r="4"/>
+      <circle cx="432" cy="594" r="3.4"/>
+    </g>
+  </g>
+
+  <g>
+    <ellipse cx="748" cy="598" rx="102" ry="26" fill="#F2EBDE" stroke="#35483A" stroke-width="4"/>
+    <ellipse cx="748" cy="596" rx="78" ry="17" fill="#FFFDF8" stroke="#C9B99E" stroke-width="3"/>
+    <g fill="none" stroke="#D9A441" stroke-width="7" stroke-linecap="round">
+      <path d="M 702 592 C 720 580 750 580 764 590 C 778 598 790 594 796 588"/>
+      <path d="M 710 598 C 732 590 750 600 770 596 C 782 594 790 598 798 594"/>
+      <path d="M 720 586 C 736 594 758 586 774 590 C 786 592 792 588 796 584"/>
+    </g>
+    <g fill="none" stroke="#EBC54F" stroke-width="5" stroke-linecap="round">
+      <path d="M 716 594 C 734 584 756 590 768 586 C 778 584 784 588 790 590"/>
+    </g>
+    <g fill="#839B78" stroke="#35483A" stroke-width="2.5">
+      <path d="M 734 584 C 726 574 732 566 742 568 C 746 576 742 582 734 584 Z"/>
+      <path d="M 766 594 C 774 586 784 588 786 596 C 778 602 770 600 766 594 Z"/>
+    </g>
+    <g fill="#C96F4C">
+      <circle cx="752" cy="594" r="4"/>
+      <circle cx="728" cy="594" r="3.4"/>
+    </g>
+  </g>
+
+  <!-- Cutlery -->
+  <g stroke="#35483A" stroke-width="5" stroke-linecap="round" opacity="0.75">
+    <path d="M 322 584 V 620 M 314 584 V 598 M 330 584 V 598"/>
+    <path d="M 886 584 V 620 M 878 584 V 598 M 894 584 V 598"/>
+  </g>
+
+  <!-- Glasses -->
+  <g fill="#FFFDF8" fill-opacity="0.35" stroke="#35483A" stroke-width="4.5" stroke-linejoin="round">
+    <path d="M 352 500 H 390 L 384 568 C 382 578 360 578 358 568 Z"/>
+    <path d="M 812 500 H 850 L 844 568 C 842 578 820 578 818 568 Z"/>
+  </g>
+  <path d="M 358 542 H 388 M 818 542 H 848" stroke="#839B78" stroke-width="5" opacity="0.7"/>
+
+  <!-- Vase with daisies -->
+  <g>
+    <path d="M 584 528 C 566 500 572 454 560 424" fill="none" stroke="#6F8864" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 602 528 C 604 480 604 440 612 404" fill="none" stroke="#6F8864" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 618 528 C 636 502 642 470 652 448" fill="none" stroke="#6F8864" stroke-width="5" stroke-linecap="round"/>
+    <g fill="#839B78" stroke="#35483A" stroke-width="2.5" stroke-linejoin="round">
+      <path d="M 578 470 C 558 452 536 456 526 472 C 546 486 566 484 578 470 Z"/>
+      <path d="M 604 476 C 624 460 646 464 654 480 C 636 494 616 490 604 476 Z"/>
+      <path d="M 636 492 C 652 480 668 484 674 498 C 658 508 644 504 636 492 Z"/>
+    </g>
+    <!-- Daisies -->
+    <g transform="translate(560 414)">
+      <g fill="#FFFDF8" stroke="#35483A" stroke-width="2.6">
+        <ellipse cx="0" cy="-19" rx="9" ry="15"/>
+        <ellipse cx="0" cy="-19" rx="9" ry="15" transform="rotate(45)"/>
+        <ellipse cx="0" cy="-19" rx="9" ry="15" transform="rotate(90)"/>
+        <ellipse cx="0" cy="-19" rx="9" ry="15" transform="rotate(135)"/>
+        <ellipse cx="0" cy="-19" rx="9" ry="15" transform="rotate(180)"/>
+        <ellipse cx="0" cy="-19" rx="9" ry="15" transform="rotate(225)"/>
+        <ellipse cx="0" cy="-19" rx="9" ry="15" transform="rotate(270)"/>
+        <ellipse cx="0" cy="-19" rx="9" ry="15" transform="rotate(315)"/>
+      </g>
+      <circle r="12" fill="#EBC54F" stroke="#35483A" stroke-width="2.8"/>
+    </g>
+    <g transform="translate(614 392) scale(0.86)">
+      <g fill="#FFFDF8" stroke="#35483A" stroke-width="2.8">
+        <ellipse cx="0" cy="-19" rx="9" ry="15"/>
+        <ellipse cx="0" cy="-19" rx="9" ry="15" transform="rotate(45)"/>
+        <ellipse cx="0" cy="-19" rx="9" ry="15" transform="rotate(90)"/>
+        <ellipse cx="0" cy="-19" rx="9" ry="15" transform="rotate(135)"/>
+        <ellipse cx="0" cy="-19" rx="9" ry="15" transform="rotate(180)"/>
+        <ellipse cx="0" cy="-19" rx="9" ry="15" transform="rotate(225)"/>
+        <ellipse cx="0" cy="-19" rx="9" ry="15" transform="rotate(270)"/>
+        <ellipse cx="0" cy="-19" rx="9" ry="15" transform="rotate(315)"/>
+      </g>
+      <circle r="12" fill="#EBC54F" stroke="#35483A" stroke-width="2.8"/>
+    </g>
+    <g transform="translate(655 438) scale(0.72)">
+      <g fill="#FFFDF8" stroke="#35483A" stroke-width="3">
+        <ellipse cx="0" cy="-19" rx="9" ry="15"/>
+        <ellipse cx="0" cy="-19" rx="9" ry="15" transform="rotate(45)"/>
+        <ellipse cx="0" cy="-19" rx="9" ry="15" transform="rotate(90)"/>
+        <ellipse cx="0" cy="-19" rx="9" ry="15" transform="rotate(135)"/>
+        <ellipse cx="0" cy="-19" rx="9" ry="15" transform="rotate(180)"/>
+        <ellipse cx="0" cy="-19" rx="9" ry="15" transform="rotate(225)"/>
+        <ellipse cx="0" cy="-19" rx="9" ry="15" transform="rotate(270)"/>
+        <ellipse cx="0" cy="-19" rx="9" ry="15" transform="rotate(315)"/>
+      </g>
+      <circle r="12" fill="#EBC54F" stroke="#35483A" stroke-width="2.8"/>
+    </g>
+    <!-- Ceramic vase -->
+    <path d="M 578 520 H 624 C 632 544 628 566 614 580 H 588 C 574 566 570 544 578 520 Z" fill="#839B78" stroke="#35483A" stroke-width="4.5" stroke-linejoin="round"/>
+    <path d="M 586 540 C 590 552 596 560 604 564" fill="none" stroke="#FAF6ED" stroke-width="4" stroke-linecap="round" opacity="0.55"/>
+  </g>
+
+</svg>
