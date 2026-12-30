@@ -48,7 +48,7 @@ export const invitationConfig: InvitationConfig = {
     // Si se deja vacío, WhatsApp se abrirá para que Margarita elija el contacto.
     phoneNumber: '50373084864',
     message:
-      'Hola, Salvador. Ya vi la sorpresa y me gustaría que coordináramos nuestra salida 🌼',
+      'Hola, Salvador. Ya leí la invitación y me gustaría que coordináramos nuestra salida 🌼',
   },
 
   audio: {

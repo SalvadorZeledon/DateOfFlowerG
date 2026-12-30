@@ -163,7 +163,7 @@ whatsapp: {
   // Solo dígitos, con código de país. México: 52 + 1 + 10 dígitos → "5215512345678".
   phoneNumber: '5215512345678',
   message:
-    'Hola, Salvador. Ya vi la sorpresa y me gustaría que coordináramos nuestra salida 🌼',
+    'Hola, Salvador. Ya leí la invitación y me gustaría que coordináramos nuestra salida 🌼',
 }
 ```
 
