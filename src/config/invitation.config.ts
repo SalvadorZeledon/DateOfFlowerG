@@ -38,9 +38,8 @@ export const invitationConfig: InvitationConfig = {
 
   profile: {
     photo: {
-      // Reemplaza el SVG por tu fotografía (por ejemplo "images/profile/salvador.jpg").
-      src: 'images/profile/salvador.svg',
-      alt: 'Retrato ilustrado provisional de Salvador',
+      src: 'images/profile/salvador-retrato.jpg',
+      alt: 'Retrato ilustrado de Salvador con pelo afro rizado y lentes cuadrados',
     },
   },
 

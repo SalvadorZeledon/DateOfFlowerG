@@ -63,7 +63,7 @@ Antes de publicar cualquier cambio conviene ejecutar `npm run lint && npm run bu
 │  ├─ favicon.svg
 │  ├─ .nojekyll                            # evita el procesado Jekyll en GitHub Pages
 │  └─ images/
-│     ├─ profile/salvador.svg              # retrato ilustrado provisional
+│     ├─ profile/                          # retrato de Salvador en la polaroid
 │     └─ destinations/
 │        ├─ lunch/                          # foto de Simmer Garden e ilustración
 │        └─ drinks/                         # foto de 1961 Los Naranjos e ilustración
@@ -283,7 +283,7 @@ npm run preview   # comprueba dist/ en local antes de publicar
 - **Identidad «Botanical Adventure»**: crema `#FAF6ED`, blanco cálido, amarillo margarita `#EBC54F`, verde salvia `#839B78`, verde bosque `#35483A`, beige `#E8DDC8` y texto secundario `#697565`, con textura de papel, margaritas SVG, pétalos suaves y notas manuscritas.
 - **Ruta**. El riel vertical con nodos numerados da paso a un mapa ilustrado a partir de 1200 px. Las tarjetas colocan la foto junto al texto según su propio ancho. La línea del mapa se dibuja al desplazarse y sigue la posición de las tarjetas.
 - **Boleto**: papel con textura, muescas de perforación que dejan ver el fondo de la sección, sello circular con texto en curva, código de barras decorativo y un talón lateral en escritorio que pasa a la parte inferior en móvil.
-- **Foto de perfil**. La presentación muestra el retrato ilustrado de Salvador hasta que se agregue una foto personal.
+- **Retrato de Salvador**. La presentación usa `public/images/profile/salvador-retrato.jpg` dentro del marco polaroid.
 - **Navegadores**: Chrome, Edge, Safari y Firefox actuales (iOS 16+, Android moderno). Se usa `dvh`/`svh`, `overflow: clip` y `color-mix`/opacidades modernas de Tailwind v4.
 - **Privacidad**. La respuesta Sí/No se conserva en la página hasta que se recarga. Los enlaces de Google Maps y WhatsApp se abren al pulsarlos.
 
